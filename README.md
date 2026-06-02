@@ -6,6 +6,8 @@ Georgios Chatzichristodoulou, Niki Efthymiou, Panagiotis Filntisis, Georgios Pav
 
 
 [![arXiv](https://img.shields.io/badge/arXiv-2512.05259-B31B1B.svg)](https://arxiv.org/abs/2512.05259)
+[![CVF](https://img.shields.io/badge/CVF-CVPRW%202026-blue.svg)](https://openaccess.thecvf.com/content/CVPR2026W/CV4CHL/html/Chatzichristodoulou_Age-Inclusive_3D_Human_Mesh_Recovery_for_Action-Preserving_Data_Anonymization_CVPRW_2026_paper.html)
+
 
 
 <img src="./assets/teaser.png">
@@ -82,14 +84,13 @@ Ubuntu Version & CUDA Compatibility: This implementation was tested and develope
 
 If you find this work useful for your research, please consider citing our paper:
 ```bibtex
-@misc{chatzichristodoulou2025ageinclusive3dhumanmesh,
-  title={Age-Inclusive 3D Human Mesh Recovery for Action-Preserving Data Anonymization}, 
-  author={Georgios Chatzichristodoulou and Niki Efthymiou and Panagiotis Filntisis and Georgios Pavlakos and Petros Maragos},
-  year={2025},
-  eprint={2512.05259},
-  archivePrefix={arXiv},
-  primaryClass={cs.CV},
-  url={https://arxiv.org/abs/2512.05259}, 
+@InProceedings{Chatzichristodoulou_2026_CVPR,
+    author    = {Chatzichristodoulou, Georgios and Efthymiou, Niki and Filntisis, Panagiotis and Pavlakos, Georgios and Maragos, Petros},
+    title     = {Age-Inclusive 3D Human Mesh Recovery for Action-Preserving Data Anonymization},
+    booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops},
+    month     = {June},
+    year      = {2026},
+    pages     = {5553-5563}
 }
 ```
 
